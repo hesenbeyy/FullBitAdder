@@ -1,5 +1,7 @@
 # Full-Adder Logic Simulator
 
+[![CI](https://github.com/hesenbeyy/FullBitAdder/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/hesenbeyy/FullBitAdder/actions/workflows/ci.yml)
+
 A portable C-based simulation of a digital logic **Full-Adder**. This project was developed as part of our coursework as **2nd-year Computer Engineering students** to demonstrate the bridge between high-level programming and low-level digital logic.
 
 ## Features
