@@ -41,7 +41,7 @@ This project uses **CMake**, allowing it to be built on any operating system.
    ```
 2. **Create a build directory and compile**:
    ```bash
-   cmake -S . -B build
+   cmake -S full_bit_adder -B build
 
    cmake --build build
    ```
